@@ -45,6 +45,24 @@ footer{text-align:center;padding:8vh 5vw 6vh;color:var(--mu);font-size:14px;bord
 .pl{aspect-ratio:16/9;background:linear-gradient(135deg,#143d2c,#2b7a8c);display:grid;place-items:center;color:#e9b949;font-size:3rem}
 .vd p{padding:0 18px}.vd .eb{margin-top:14px}.vd h3{font-size:1.15rem;padding:4px 18px 0}.vd .go{display:block;padding:10px 18px 18px;color:var(--au);font-weight:700;font-size:14px}
 @media(max-width:640px){.pdf{grid-template-columns:1fr}.cv{max-width:180px}}
+@keyframes up{from{opacity:0;transform:translateY(26px)}}
+.hero .eb,.hero h1,.hero p,.hero .btn{animation:up .9s both}.hero h1{animation-delay:.15s}.hero p{animation-delay:.3s}.hero .btn{animation-delay:.45s}
+.sun{transform-box:fill-box;transform-origin:center;animation:pls 4s ease-in-out infinite alternate}@keyframes pls{to{transform:scale(1.12);opacity:1}}
+.can{animation:sw 5s ease-in-out infinite alternate}@keyframes sw{to{transform:translateX(8px)}}
+.rvr{animation:sh 3s ease-in-out infinite alternate}@keyframes sh{to{opacity:.55;transform:translateX(-12px)}}
+.bd{fill:none;stroke:#f4efe2;stroke-width:2;stroke-linecap:round;animation:fly 16s linear infinite}@keyframes fly{from{transform:translate(-80px,0)}to{transform:translate(1000px,-50px)}}
+.art{margin:-30px -30px 22px;line-height:0;animation:up .5s both}.art svg{width:100%;height:auto;display:block}
+.gr{transform-origin:600px 110px;animation:gw 4s ease-in-out infinite alternate}@keyframes gw{to{transform:scaleX(1.2)}}
+.dr{animation:fl 2.4s ease-in infinite}.d2{animation-delay:.8s}.d3{animation-delay:1.5s}@keyframes fl{0%{transform:translateY(-10px);opacity:0}20%{opacity:1}100%{transform:translateY(130px);opacity:0}}
+.tb{animation:tbp 3s ease-in-out infinite alternate}@keyframes tbp{to{opacity:.35}}
+.lf{animation:lfd 5s ease-in-out infinite alternate}@keyframes lfd{to{transform:translate(140px,90px) rotate(70deg)}}
+.fs{animation:sm 7s linear infinite}@keyframes sm{0%{transform:translateX(60px);opacity:0}10%,90%{opacity:1}100%{transform:translateX(470px);opacity:0}}
+.sp{transform-box:fill-box;transform-origin:50% 100%;animation:go 3s ease-out infinite alternate}@keyframes go{from{transform:scale(.3)}}
+dialog[open]{animation:pop .4s cubic-bezier(.2,1.4,.4,1)}@keyframes pop{from{opacity:0;transform:scale(.85) translateY(24px)}}dialog[open]::backdrop{animation:fi .3s}@keyframes fi{from{opacity:0}}
+.card:hover b{animation:wg .5s}@keyframes wg{50%{transform:rotate(-8deg) scale(1.2)}}.av{transition:transform .3s}.bx:hover .av{transform:rotate(-10deg) scale(1.12)}details[open] p{animation:up .4s both}
+.grid>.rv:nth-child(2){transition-delay:.1s}.grid>.rv:nth-child(3){transition-delay:.2s}.grid>.rv:nth-child(4){transition-delay:.3s}.grid>.rv:nth-child(5){transition-delay:.4s}
+#pg{position:fixed;top:env(safe-area-inset-top,0px);left:0;height:3px;width:0;background:linear-gradient(90deg,var(--au),var(--rv));z-index:12}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 @media print{.nv,.hero svg{display:none}.rv{opacity:1;transform:none}}
 </style></head><body>
 <header class="nv"><a href="#inicio" class="fr" style="font-weight:700;font-size:1.15rem">◈ Oro y selva</a>
@@ -56,9 +74,9 @@ footer{text-align:center;padding:8vh 5vw 6vh;color:var(--mu);font-size:14px;bord
 <p>Consecuencias ambientales de la minería ilegal sobre los recursos hídricos y los ecosistemas forestales de Madre de Dios.</p>
 <a class="btn" href="#temas">Explora los cinco temas ↓</a></div>
 <svg viewBox="0 0 900 380" role="img" aria-label="Ilustración de bosque amazónico, un río y una franja de terreno removido por la minería"><defs><pattern id="t" width="34" height="34" patternUnits="userSpaceOnUse"><circle cx="17" cy="20" r="16" fill="#1b5c3f"/></pattern></defs>
-<circle cx="700" cy="110" r="46" fill="#e9b949" opacity=".9"/><path d="M0 230Q150 150 300 220T600 200T900 230V380H0Z" fill="#124a34"/><rect y="250" width="900" height="130" fill="url(#t)"/><path d="M0 295H900V380H0Z" fill="#0f3d2b"/>
+<circle class="sun" cx="700" cy="110" r="46" fill="#e9b949" opacity=".9"/><path d="M0 230Q150 150 300 220T600 200T900 230V380H0Z" fill="#124a34"/><rect class="can" x="-10" y="250" width="920" height="130" fill="url(#t)"/><path d="M0 295H900V380H0Z" fill="#0f3d2b"/>
 <path d="M520 380C540 330 600 320 640 290S760 250 900 262V300C780 290 700 320 680 380Z" fill="#c9a36a"/><ellipse cx="640" cy="345" rx="48" ry="12" fill="#b88a2e"/><ellipse cx="770" cy="318" rx="34" ry="8" fill="#d9a53a"/>
-<path d="M0 335C150 305 260 360 420 338S520 305 560 380H0Z" fill="#2b7a8c" opacity=".85"/></svg></div>
+<path class="rvr" d="M0 335C150 305 260 360 420 338S520 305 560 380H0Z" fill="#2b7a8c" opacity=".85"/><path class="bd" d="M0 70q8-9 16 0q8-9 16 0"/><path class="bd" style="animation-delay:-6s" d="M0 110q6-7 12 0q6-7 12 0"/></svg></div>
 
 <section id="cifras"><p class="eb">Contexto</p><h2>Una región transformada por el oro</h2>
 <p class="lead">Hasta mediados de 2025, el MAAP registró 135 939 hectáreas deforestadas por minería de oro en Madre de Dios: el 97,5 % del total nacional (139 169 ha). La actividad ya llega a comunidades indígenas y zonas de amortiguamiento de áreas naturales protegidas.</p>
@@ -136,8 +154,25 @@ const V=[
 ["Actualidad Ambiental · 2016","Las rutas del oro","Documental sobre el camino del oro ilegal amazónico; muestra lo que ocurre en La Pampa y Huepetuhe.","https://www.actualidadambiental.pe/video-documental-las-rutas-del-oro-ya-esta-en-linea/"]];
 g("qa").innerHTML=Q.map(q=>`<details><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join("");
 g("vids").innerHTML=V.map(v=>`<a class="bx vd rv" href="${v[3]}" target="_blank" rel="noopener"><div class="pl">▶</div><p class="eb">${v[0]}</p><h3>${v[1]}</h3><p>${v[2]}</p><span class="go">Ver video ↗</span></a>`).join("");
+const S=b=>`<svg viewBox='0 0 600 220' aria-hidden='true'>${b}</svg>`,BG="<rect width='600' height='220' fill='#143d2c'/>";
+const A=[
+S(`<rect width='600' height='220' fill='#1b5c3f'/><g fill='#14472f'><circle cx='90' cy='60' r='42'/><circle cx='210' cy='150' r='56'/><circle cx='330' cy='50' r='46'/></g><path class='gr' d='M600 0V220H400C380 150 420 80 400 0Z' fill='#c9a36a'/><ellipse class='tb' cx='500' cy='80' rx='46' ry='14' fill='#d9a53a'/><ellipse class='tb' cx='470' cy='160' rx='34' ry='10' fill='#b88a2e'/>`),
+S(`${BG}<path d='M0 130C150 100 300 180 600 120V220H0Z' fill='#2b7a8c'/><path class='tb' d='M260 140C340 130 460 165 600 130V220H300Z' fill='#a97b45'/><g fill='#aab4bb'><circle class='dr' cx='140' cy='20' r='9'/><circle class='dr d2' cx='260' cy='10' r='7'/><circle class='dr d3' cx='380' cy='18' r='8'/></g>`),
+S(`${BG}<circle cx='50' cy='85' r='40' fill='#1b5c3f'/><rect x='46' y='110' width='9' height='50' fill='#5b4326'/><circle cx='125' cy='95' r='34' fill='#1b5c3f'/><rect x='121' y='116' width='8' height='44' fill='#5b4326'/><path d='M0 150l90-12 100 14 110-16 120 15 110-12 70 10V220H0Z' fill='#c9a36a'/><g fill='#8a6a3b'><rect x='230' y='136' width='22' height='16' rx='3'/><rect x='340' y='140' width='22' height='14' rx='3'/><rect x='460' y='136' width='22' height='16' rx='3'/></g><path class='lf' d='M300 40q8-10 16 0q-8 10-16 0' fill='#7fcf9e'/>`),
+S(`${BG}<ellipse cx='300' cy='150' rx='270' ry='62' fill='#2b7a8c'/><g transform='translate(0 140)'><g class='fs'><path d='M12 0q17-14 34 0q-17 14-34 0zM12 0L0-9v18z' fill='#e9b949'/></g></g><g transform='translate(0 175)'><g class='fs' style='animation-delay:-3s'><path d='M12 0q17-14 34 0q-17 14-34 0zM12 0L0-9v18z' fill='#f4efe2'/></g></g><path d='M40 190q-5-40 10-60q5 30-10 60zM560 190q5-40-10-60q-5 30 10 60z' fill='#7fcf9e'/>`),
+S(`${BG}<circle class='sun' cx='500' cy='55' r='30' fill='#e9b949'/><rect y='170' width='600' height='50' fill='#8a6a3b'/><g class='sp'><rect x='148' y='120' width='6' height='52' fill='#5b8a4a'/><ellipse cx='138' cy='118' rx='18' ry='9' fill='#7fcf9e'/><ellipse cx='164' cy='108' rx='18' ry='9' fill='#7fcf9e'/></g><g class='sp' style='animation-delay:.6s'><rect x='298' y='100' width='6' height='72' fill='#5b8a4a'/><ellipse cx='286' cy='98' rx='22' ry='11' fill='#7fcf9e'/><ellipse cx='316' cy='86' rx='22' ry='11' fill='#7fcf9e'/></g><g class='sp' style='animation-delay:1.2s'><rect x='438' y='130' width='6' height='42' fill='#5b8a4a'/><ellipse cx='428' cy='128' rx='15' ry='8' fill='#7fcf9e'/><ellipse cx='452' cy='120' rx='15' ry='8' fill='#7fcf9e'/></g>`)];
+let ac,on=false,av;
+const snd=k=>{if(!on)return;const o=ac.createOscillator(),v=ac.createGain(),t=ac.currentTime,f={open:[520,880],tap:[650,800]}[k]||[500,500];o.connect(v);v.connect(ac.destination);o.frequency.setValueAtTime(f[0],t);o.frequency.exponentialRampToValueAtTime(f[1],t+.12);v.gain.setValueAtTime(.08,t);v.gain.exponentialRampToValueAtTime(.001,t+.18);o.start(t);o.stop(t+.2)};
+const chirp=()=>{for(let i=0;i<3;i++){const o=ac.createOscillator(),v=ac.createGain(),t=ac.currentTime+i*.14;o.connect(v);v.connect(ac.destination);o.frequency.setValueAtTime(2400+i*300,t);o.frequency.exponentialRampToValueAtTime(3400,t+.08);v.gain.setValueAtTime(.025,t);v.gain.exponentialRampToValueAtTime(.001,t+.1);o.start(t);o.stop(t+.11)}};
+const amb=()=>{const n=ac.sampleRate*2,b=ac.createBuffer(1,n,ac.sampleRate),d=b.getChannelData(0);for(let i=0;i<n;i++)d[i]=Math.random()*2-1;const s=ac.createBufferSource(),f=ac.createBiquadFilter(),v=ac.createGain();s.buffer=b;s.loop=true;f.type='lowpass';f.frequency.value=500;s.connect(f);f.connect(v);v.connect(ac.destination);s.start();return v};
+const sb=document.createElement('button');sb.textContent='🔇';sb.setAttribute('aria-label','Activar sonido');g('th').after(sb);
+sb.onclick=()=>{try{if(!ac)ac=new(window.AudioContext||window.webkitAudioContext)();on=!on;sb.textContent=on?'🔊':'🔇';if(on){ac.resume();av=av||amb();av.gain.value=.03;snd('tap')}else if(av)av.gain.value=0}catch(e){}};
+setInterval(()=>{if(on)chirp()},5000);
+document.addEventListener('click',e=>{if(e.target.closest('a,summary,.btn'))snd('tap')});
+document.body.insertAdjacentHTML('afterbegin','<div id=pg></div>');
+addEventListener('scroll',()=>{const h=document.documentElement;g('pg').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
 document.addEventListener("click",e=>{const c=e.target.closest(".card");
-if(c){const t=T[c.dataset.i];g("mb").innerHTML=`<p class="eb">${t.n} · ${t.t}</p><h3>${t.h}</h3><p>${t.c}</p><ul>${t.s.map(s=>`<li><b>${s[0]}</b> ${s[1]}</li>`).join("")}</ul><button class="btn x">Cerrar</button>`;d.showModal()}
+if(c){const t=T[c.dataset.i];g("mb").innerHTML=`<div class="art">${A[c.dataset.i]}</div><p class="eb">${t.n} · ${t.t}</p><h3>${t.h}</h3><p>${t.c}</p><ul>${t.s.map(s=>`<li><b>${s[0]}</b> ${s[1]}</li>`).join("")}</ul><button class="btn x">Cerrar</button>`;d.showModal();snd('open')}
 else if(e.target===d||e.target.closest(".x"))d.close()});
 g("th").onclick=()=>{const r=document.documentElement,k=r.dataset.theme?r.dataset.theme==="dark":matchMedia("(prefers-color-scheme:dark)").matches;r.dataset.theme=k?"light":"dark"};
 const count=n=>{const to=+n.dataset.n,dc=+n.dataset.d||0,t0=performance.now();(function f(t){const p=Math.min((t-t0)/1600,1),v=(to*p).toFixed(dc).replace(".",",");n.textContent=v.replace(/\B(?=(\d{3})+(?!\d))/g,"\u00a0");if(p<1)requestAnimationFrame(f)})(t0)};

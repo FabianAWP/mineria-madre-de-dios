@@ -6,7 +6,7 @@
 <style>
 :root{--bg:#fff;--cd:#fff;--tx:#1b2a22;--mu:#5b6b60;--ac:#1f4d3a;--on:#fff;--au:#9a6a10;--rv:#2b7a8c;--ln:#e0d6c2;--nv:rgba(255,255,255,.92);--sh:0 10px 30px rgba(31,77,58,.12);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 
-:root[data-theme="dark"]{--bg:#0e1a14;--cd:#15281f;--tx:#ece6d6;--mu:#a6b5aa;--ac:#8fd1a8;--on:#0e1a14;--au:#e0b252;--rv:#5bb5c7;--ln:#26402f;--nv:rgba(14,26,20,.88);--sh:0 10px 30px rgba(0,0,0,.35)}
+:root{color-scheme:light}html,body{background:#fff}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
 body{margin:0;font:400 17px/1.65 "DM Sans",system-ui,sans-serif;background:var(--bg);color:var(--tx)}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--nv);backdrop-filter:blur(12px)}
@@ -65,10 +65,11 @@ dialog[open]{animation:pop .4s cubic-bezier(.2,1.4,.4,1)}@keyframes pop{from{opa
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 .hf{max-width:1180px;margin:5vh auto 0;border-radius:22px 22px 0 0;overflow:hidden;position:relative;line-height:0;animation:up 1s .5s both}.hf img{width:100%;height:auto;display:block;animation:kb 20s ease-in-out infinite alternate}@keyframes kb{to{transform:scale(1.08)}}
 .cap{position:absolute;left:12px;bottom:10px;font:11px/1.2 "DM Sans",sans-serif;color:#fff;background:rgba(0,0,0,.5);padding:4px 8px;border-radius:6px}.art{position:relative}.art img{width:100%;height:auto;display:block}
+.cap:empty{display:none}
 @media print{.nv,.hero svg{display:none}.rv{opacity:1;transform:none}}
 </style></head><body>
 <header class="nv"><a href="#inicio" class="fr" style="font-weight:700;font-size:1.15rem">◈ Oro y selva</a>
-<nav><a href="#cifras">Contexto</a><a href="#temas">Los cinco temas</a><a href="#cierre">Conclusión</a><a href="#preguntas">Preguntas</a><a href="#videos">Videos</a><a href="#biblioteca">Biblioteca</a><a href="#referencias">Referencias</a><a href="#equipo">Equipo</a><button id="th" aria-label="Cambiar tema">◐</button></nav></header>
+<nav><a href="#cifras">Contexto</a><a href="#temas">Los cinco temas</a><a href="#cierre">Conclusión</a><a href="#preguntas">Preguntas</a><a href="#videos">Videos</a><a href="#biblioteca">Biblioteca</a><a href="#referencias">Referencias</a><a href="#equipo">Equipo</a><button id="th" aria-label="Cambiar tema" hidden>◐</button></nav></header>
 
 <main id="inicio"><div class="hero"><div>
 <p class="eb">Madre de Dios · Perú · 2019–2025</p>
@@ -112,7 +113,7 @@ dialog[open]{animation:pop .4s cubic-bezier(.2,1.4,.4,1)}@keyframes pop{from{opa
 <section id="equipo"><p class="eb">Nuestro equipo</p><h2>Detrás del proyecto</h2>
 <p class="lead">Estudiantes de Ingeniería Civil · Universidad Científica del Sur · Lima, Perú · 2026-2</p>
 <div class="grid" id="team"></div><p class="lead" style="margin-top:28px">Docente: <b>Carmen Rivera Mendoza</b></p></section></main>
-<footer>◈ Oro y selva · Trabajo final de Comunicación y Redacción Científica<br>Ilustración creada para el proyecto. Datos tomados de las fuentes citadas. <a href="#inicio">Volver al inicio ↑</a></footer>
+<footer>◈ Oro y selva · Trabajo final de Comunicación y Redacción Científica<br>Imágenes ilustrativas creadas para el proyecto. Datos tomados de las fuentes citadas. <a href="#inicio">Volver al inicio ↑</a></footer>
 <dialog id="m"><div id="mb"></div></dialog>
 <script>
 /* ===== IMÁGENES: AQUÍ PUEDES CAMBIARLAS =====
@@ -120,12 +121,12 @@ dialog[open]{animation:pop .4s cubic-bezier(.2,1.4,.4,1)}@keyframes pop{from{opa
    Para usar tus fotos: súbelas a GitHub con el mismo nombre de archivo (o cambia el nombre aquí).
    Si pones fotos reales, cambia el pie de foto y cita la fuente. */
 const FOTOS=[
-["portada.jpg","Vista aérea de un río amazónico y de terreno removido por la minería ilegal en Madre de Dios","Imagen ilustrativa generada por computadora"],
-["tema1.jpg","Vista aérea del avance de la minería sobre el bosque amazónico","Imagen ilustrativa generada por computadora"],
-["tema2.jpg","Río amazónico con aguas turbias por los sedimentos de la minería","Imagen ilustrativa generada por computadora"],
-["tema3.jpg","Terreno removido con montículos de grava y arena","Imagen ilustrativa generada por computadora"],
-["tema4.jpg","Poza minera rodeada de vegetación","Imagen ilustrativa generada por computadora"],
-["tema5.jpg","Terreno minero abandonado donde vuelve a crecer la vegetación","Imagen ilustrativa generada por computadora"]];
+["portada.jpg","Vista aérea de un río amazónico y de terreno removido por la minería ilegal en Madre de Dios",""],
+["tema1.jpg","Vista aérea del avance de la minería sobre el bosque amazónico",""],
+["tema2.jpg","Río amazónico con aguas turbias por los sedimentos de la minería",""],
+["tema3.jpg","Terreno removido con montículos de grava y arena",""],
+["tema4.jpg","Poza minera rodeada de vegetación",""],
+["tema5.jpg","Terreno minero abandonado donde vuelve a crecer la vegetación",""]];
 const T=[
 {n:"01",t:"Expansión territorial",h:"El frente minero avanza y la cobertura vegetal retrocede.",c:"El crecimiento de la ocupación minera reduce la cobertura vegetal, y las proyecciones territoriales permiten estimar cuánto bosque quedaría en las zonas afectadas.",s:[["Becerra et al. (2024):","con imágenes de radar detectaron alertas de pérdida forestal por minería aurífera en 1 864 ha durante 2022."],["Racua Villar (2026):","+2 579,13 ha deforestadas en el ECA Amarakaeri (2018–2024); el peso de la minería subió del 65,50 % al 72,80 %."],["Gallardo Bolaños y Peña Granados (2024):","6 449,11 ha de cobertura vegetal perdidas en Huepetuhe (1999–2023); proyectan que en 2031 quedarían 41 651,07 ha."]]},
 {n:"02",t:"Agua contaminada",h:"Mercurio y sedimentos deterioran ríos y cuerpos de agua.",c:"El mercurio y los métodos de extracción alteran la calidad del agua y afectan a los ecosistemas acuáticos.",s:[["Blanco Ayma (2024):","en el río Huepetuhe se registró mercurio de 0,0007 mg/L en el agua y 0,027 mg/kg en los sedimentos; los metales pesados pueden acumularse en organismos acuáticos y afectar la cadena alimentaria."],["Beraún-Espíritu y Moscoso-Paucarchuco (2025):","858 impactos en la subcuenca del Inambari (468 físicos, 130 biológicos y 260 socioeconómicos; cifra total, no solo hídrica). Las tracas aumentan los sedimentos y las dragas, la turbidez."]]},

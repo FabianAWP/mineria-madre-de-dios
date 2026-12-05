@@ -4,8 +4,8 @@
 <title>Oro y selva · Minería ilegal en Madre de Dios (2019–2025)</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=DM+Sans:wght@400;500;700&display=swap">
 <style>
-:root{--bg:#f6f1e7;--cd:#fffdf8;--tx:#1b2a22;--mu:#5b6b60;--ac:#1f4d3a;--on:#fff;--au:#b8821c;--rv:#2b7a8c;--ln:#e0d6c2;--nv:rgba(246,241,231,.88);--sh:0 10px 30px rgba(31,77,58,.12);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1a14;--cd:#15281f;--tx:#ece6d6;--mu:#a6b5aa;--ac:#8fd1a8;--on:#0e1a14;--au:#e0b252;--rv:#5bb5c7;--ln:#26402f;--nv:rgba(14,26,20,.88);--sh:0 10px 30px rgba(0,0,0,.35)}}
+:root{--bg:#fff;--cd:#fff;--tx:#1b2a22;--mu:#5b6b60;--ac:#1f4d3a;--on:#fff;--au:#9a6a10;--rv:#2b7a8c;--ln:#e0d6c2;--nv:rgba(255,255,255,.92);--sh:0 10px 30px rgba(31,77,58,.12);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+
 :root[data-theme="dark"]{--bg:#0e1a14;--cd:#15281f;--tx:#ece6d6;--mu:#a6b5aa;--ac:#8fd1a8;--on:#0e1a14;--au:#e0b252;--rv:#5bb5c7;--ln:#26402f;--nv:rgba(14,26,20,.88);--sh:0 10px 30px rgba(0,0,0,.35)}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
 body{margin:0;font:400 17px/1.65 "DM Sans",system-ui,sans-serif;background:var(--bg);color:var(--tx)}
@@ -14,12 +14,12 @@ h1,h2,h3,.fr{font-family:Fraunces,Georgia,serif;line-height:1.1;margin:0}a{color
 .nv{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;display:flex;gap:16px;align-items:center;justify-content:space-between;padding:12px 5vw;background:var(--nv);backdrop-filter:blur(12px);border-bottom:1px solid var(--ln)}
 .nv nav{display:flex;gap:18px;overflow-x:auto;white-space:nowrap;font-size:14px;align-items:center}.nv a{text-decoration:none}.nv a:hover{color:var(--au)}
 .nv button{background:none;border:1px solid var(--ln);color:var(--tx);border-radius:50%;width:32px;height:32px;cursor:pointer}
-.hero{color:#f4efe2;background:linear-gradient(#0b241b,#143d2c 62%,#1f4d3a);padding:11vh 5vw 0;overflow:hidden}
+.hero{color:var(--tx);background:var(--bg);padding:11vh 5vw 0;overflow:hidden}
 .hero>div{max-width:1180px;margin:auto}.hero svg{display:block;width:100%;height:auto;margin-top:5vh}
-.eb{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--au);font-weight:700;margin:0}.hero .eb{color:#e9b949}
-h1{font-size:clamp(2.4rem,6.5vw,5rem);max-width:16ch;margin:14px 0 18px}h1 em{color:#e9b949;font-weight:500}
+.eb{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--au);font-weight:700;margin:0}
+h1{font-size:clamp(2.4rem,6.5vw,5rem);max-width:16ch;margin:14px 0 18px}h1 em{color:var(--au);font-weight:500}
 .hero p{max-width:56ch;opacity:.88}
-.btn{display:inline-block;padding:13px 24px;border-radius:99px;background:var(--ac);color:var(--on);text-decoration:none;font:700 16px "DM Sans",sans-serif;border:0;cursor:pointer}.hero .btn{background:#e9b949;color:#0b241b}
+.btn{display:inline-block;padding:13px 24px;border-radius:99px;background:var(--ac);color:var(--on);text-decoration:none;font:700 16px "DM Sans",sans-serif;border:0;cursor:pointer}
 .btn.o{background:none;color:var(--tx);border:1px solid var(--ln)}
 section{padding:11vh 5vw;max-width:1180px;margin:auto}h2{font-size:clamp(1.8rem,4vw,3rem);margin:8px 0 14px}.lead{color:var(--mu);max-width:62ch}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:30px}
@@ -63,6 +63,8 @@ dialog[open]{animation:pop .4s cubic-bezier(.2,1.4,.4,1)}@keyframes pop{from{opa
 .grid>.rv:nth-child(2){transition-delay:.1s}.grid>.rv:nth-child(3){transition-delay:.2s}.grid>.rv:nth-child(4){transition-delay:.3s}.grid>.rv:nth-child(5){transition-delay:.4s}
 #pg{position:fixed;top:env(safe-area-inset-top,0px);left:0;height:3px;width:0;background:linear-gradient(90deg,var(--au),var(--rv));z-index:12}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+.hf{max-width:1180px;margin:5vh auto 0;border-radius:22px 22px 0 0;overflow:hidden;position:relative;line-height:0;animation:up 1s .5s both}.hf img{width:100%;height:auto;display:block;animation:kb 20s ease-in-out infinite alternate}@keyframes kb{to{transform:scale(1.08)}}
+.cap{position:absolute;left:12px;bottom:10px;font:11px/1.2 "DM Sans",sans-serif;color:#fff;background:rgba(0,0,0,.5);padding:4px 8px;border-radius:6px}.art{position:relative}.art img{width:100%;height:auto;display:block}
 @media print{.nv,.hero svg{display:none}.rv{opacity:1;transform:none}}
 </style></head><body>
 <header class="nv"><a href="#inicio" class="fr" style="font-weight:700;font-size:1.15rem">◈ Oro y selva</a>
@@ -73,10 +75,7 @@ dialog[open]{animation:pop .4s cubic-bezier(.2,1.4,.4,1)}@keyframes pop{from{opa
 <h1>El oro deja huella. <em>El bosque tarda en volver.</em></h1>
 <p>Consecuencias ambientales de la minería ilegal sobre los recursos hídricos y los ecosistemas forestales de Madre de Dios.</p>
 <a class="btn" href="#temas">Explora los cinco temas ↓</a></div>
-<svg viewBox="0 0 900 380" role="img" aria-label="Ilustración de bosque amazónico, un río y una franja de terreno removido por la minería"><defs><pattern id="t" width="34" height="34" patternUnits="userSpaceOnUse"><circle cx="17" cy="20" r="16" fill="#1b5c3f"/></pattern></defs>
-<circle class="sun" cx="700" cy="110" r="46" fill="#e9b949" opacity=".9"/><path d="M0 230Q150 150 300 220T600 200T900 230V380H0Z" fill="#124a34"/><rect class="can" x="-10" y="250" width="920" height="130" fill="url(#t)"/><path d="M0 295H900V380H0Z" fill="#0f3d2b"/>
-<path d="M520 380C540 330 600 320 640 290S760 250 900 262V300C780 290 700 320 680 380Z" fill="#c9a36a"/><ellipse cx="640" cy="345" rx="48" ry="12" fill="#b88a2e"/><ellipse cx="770" cy="318" rx="34" ry="8" fill="#d9a53a"/>
-<path class="rvr" d="M0 335C150 305 260 360 420 338S520 305 560 380H0Z" fill="#2b7a8c" opacity=".85"/><path class="bd" d="M0 70q8-9 16 0q8-9 16 0"/><path class="bd" style="animation-delay:-6s" d="M0 110q6-7 12 0q6-7 12 0"/></svg></div>
+<figure class="hf"><img id="hi" alt=""><small class="cap" id="hc"></small></figure></div>
 
 <section id="cifras"><p class="eb">Contexto</p><h2>Una región transformada por el oro</h2>
 <p class="lead">Hasta mediados de 2025, el MAAP registró 135 939 hectáreas deforestadas por minería de oro en Madre de Dios: el 97,5 % del total nacional (139 169 ha). La actividad ya llega a comunidades indígenas y zonas de amortiguamiento de áreas naturales protegidas.</p>
@@ -116,6 +115,17 @@ dialog[open]{animation:pop .4s cubic-bezier(.2,1.4,.4,1)}@keyframes pop{from{opa
 <footer>◈ Oro y selva · Trabajo final de Comunicación y Redacción Científica<br>Ilustración creada para el proyecto. Datos tomados de las fuentes citadas. <a href="#inicio">Volver al inicio ↑</a></footer>
 <dialog id="m"><div id="mb"></div></dialog>
 <script>
+/* ===== IMÁGENES: AQUÍ PUEDES CAMBIARLAS =====
+   Cada línea es: ["archivo.jpg","descripción de la imagen","pie de foto"]
+   Para usar tus fotos: súbelas a GitHub con el mismo nombre de archivo (o cambia el nombre aquí).
+   Si pones fotos reales, cambia el pie de foto y cita la fuente. */
+const FOTOS=[
+["portada.jpg","Vista aérea de un río amazónico y de terreno removido por la minería ilegal en Madre de Dios","Imagen ilustrativa generada por computadora"],
+["tema1.jpg","Vista aérea del avance de la minería sobre el bosque amazónico","Imagen ilustrativa generada por computadora"],
+["tema2.jpg","Río amazónico con aguas turbias por los sedimentos de la minería","Imagen ilustrativa generada por computadora"],
+["tema3.jpg","Terreno removido con montículos de grava y arena","Imagen ilustrativa generada por computadora"],
+["tema4.jpg","Poza minera rodeada de vegetación","Imagen ilustrativa generada por computadora"],
+["tema5.jpg","Terreno minero abandonado donde vuelve a crecer la vegetación","Imagen ilustrativa generada por computadora"]];
 const T=[
 {n:"01",t:"Expansión territorial",h:"El frente minero avanza y la cobertura vegetal retrocede.",c:"El crecimiento de la ocupación minera reduce la cobertura vegetal, y las proyecciones territoriales permiten estimar cuánto bosque quedaría en las zonas afectadas.",s:[["Becerra et al. (2024):","con imágenes de radar detectaron alertas de pérdida forestal por minería aurífera en 1 864 ha durante 2022."],["Racua Villar (2026):","+2 579,13 ha deforestadas en el ECA Amarakaeri (2018–2024); el peso de la minería subió del 65,50 % al 72,80 %."],["Gallardo Bolaños y Peña Granados (2024):","6 449,11 ha de cobertura vegetal perdidas en Huepetuhe (1999–2023); proyectan que en 2031 quedarían 41 651,07 ha."]]},
 {n:"02",t:"Agua contaminada",h:"Mercurio y sedimentos deterioran ríos y cuerpos de agua.",c:"El mercurio y los métodos de extracción alteran la calidad del agua y afectan a los ecosistemas acuáticos.",s:[["Blanco Ayma (2024):","en el río Huepetuhe se registró mercurio de 0,0007 mg/L en el agua y 0,027 mg/kg en los sedimentos; los metales pesados pueden acumularse en organismos acuáticos y afectar la cadena alimentaria."],["Beraún-Espíritu y Moscoso-Paucarchuco (2025):","858 impactos en la subcuenca del Inambari (468 físicos, 130 biológicos y 260 socioeconómicos; cifra total, no solo hídrica). Las tracas aumentan los sedimentos y las dragas, la turbidez."]]},
@@ -155,12 +165,8 @@ const V=[
 g("qa").innerHTML=Q.map(q=>`<details><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join("");
 g("vids").innerHTML=V.map(v=>`<a class="bx vd rv" href="${v[3]}" target="_blank" rel="noopener"><div class="pl">▶</div><p class="eb">${v[0]}</p><h3>${v[1]}</h3><p>${v[2]}</p><span class="go">Ver video ↗</span></a>`).join("");
 const S=b=>`<svg viewBox='0 0 600 220' aria-hidden='true'>${b}</svg>`,BG="<rect width='600' height='220' fill='#143d2c'/>";
-const A=[
-S(`<rect width='600' height='220' fill='#1b5c3f'/><g fill='#14472f'><circle cx='90' cy='60' r='42'/><circle cx='210' cy='150' r='56'/><circle cx='330' cy='50' r='46'/></g><path class='gr' d='M600 0V220H400C380 150 420 80 400 0Z' fill='#c9a36a'/><ellipse class='tb' cx='500' cy='80' rx='46' ry='14' fill='#d9a53a'/><ellipse class='tb' cx='470' cy='160' rx='34' ry='10' fill='#b88a2e'/>`),
-S(`${BG}<path d='M0 130C150 100 300 180 600 120V220H0Z' fill='#2b7a8c'/><path class='tb' d='M260 140C340 130 460 165 600 130V220H300Z' fill='#a97b45'/><g fill='#aab4bb'><circle class='dr' cx='140' cy='20' r='9'/><circle class='dr d2' cx='260' cy='10' r='7'/><circle class='dr d3' cx='380' cy='18' r='8'/></g>`),
-S(`${BG}<circle cx='50' cy='85' r='40' fill='#1b5c3f'/><rect x='46' y='110' width='9' height='50' fill='#5b4326'/><circle cx='125' cy='95' r='34' fill='#1b5c3f'/><rect x='121' y='116' width='8' height='44' fill='#5b4326'/><path d='M0 150l90-12 100 14 110-16 120 15 110-12 70 10V220H0Z' fill='#c9a36a'/><g fill='#8a6a3b'><rect x='230' y='136' width='22' height='16' rx='3'/><rect x='340' y='140' width='22' height='14' rx='3'/><rect x='460' y='136' width='22' height='16' rx='3'/></g><path class='lf' d='M300 40q8-10 16 0q-8 10-16 0' fill='#7fcf9e'/>`),
-S(`${BG}<ellipse cx='300' cy='150' rx='270' ry='62' fill='#2b7a8c'/><g transform='translate(0 140)'><g class='fs'><path d='M12 0q17-14 34 0q-17 14-34 0zM12 0L0-9v18z' fill='#e9b949'/></g></g><g transform='translate(0 175)'><g class='fs' style='animation-delay:-3s'><path d='M12 0q17-14 34 0q-17 14-34 0zM12 0L0-9v18z' fill='#f4efe2'/></g></g><path d='M40 190q-5-40 10-60q5 30-10 60zM560 190q5-40-10-60q-5 30 10 60z' fill='#7fcf9e'/>`),
-S(`${BG}<circle class='sun' cx='500' cy='55' r='30' fill='#e9b949'/><rect y='170' width='600' height='50' fill='#8a6a3b'/><g class='sp'><rect x='148' y='120' width='6' height='52' fill='#5b8a4a'/><ellipse cx='138' cy='118' rx='18' ry='9' fill='#7fcf9e'/><ellipse cx='164' cy='108' rx='18' ry='9' fill='#7fcf9e'/></g><g class='sp' style='animation-delay:.6s'><rect x='298' y='100' width='6' height='72' fill='#5b8a4a'/><ellipse cx='286' cy='98' rx='22' ry='11' fill='#7fcf9e'/><ellipse cx='316' cy='86' rx='22' ry='11' fill='#7fcf9e'/></g><g class='sp' style='animation-delay:1.2s'><rect x='438' y='130' width='6' height='42' fill='#5b8a4a'/><ellipse cx='428' cy='128' rx='15' ry='8' fill='#7fcf9e'/><ellipse cx='452' cy='120' rx='15' ry='8' fill='#7fcf9e'/></g>`)];
+const A=FOTOS.slice(1).map(f=>`<img src="${f[0]}" alt="${f[1]}"><small class='cap'>${f[2]}</small>`);
+g("hi").src=FOTOS[0][0];g("hi").alt=FOTOS[0][1];g("hc").textContent=FOTOS[0][2];
 let ac,on=false,av;
 const snd=k=>{if(!on)return;const o=ac.createOscillator(),v=ac.createGain(),t=ac.currentTime,f={open:[520,880],tap:[650,800]}[k]||[500,500];o.connect(v);v.connect(ac.destination);o.frequency.setValueAtTime(f[0],t);o.frequency.exponentialRampToValueAtTime(f[1],t+.12);v.gain.setValueAtTime(.08,t);v.gain.exponentialRampToValueAtTime(.001,t+.18);o.start(t);o.stop(t+.2)};
 const chirp=()=>{for(let i=0;i<3;i++){const o=ac.createOscillator(),v=ac.createGain(),t=ac.currentTime+i*.14;o.connect(v);v.connect(ac.destination);o.frequency.setValueAtTime(2400+i*300,t);o.frequency.exponentialRampToValueAtTime(3400,t+.08);v.gain.setValueAtTime(.025,t);v.gain.exponentialRampToValueAtTime(.001,t+.1);o.start(t);o.stop(t+.11)}};
@@ -174,7 +180,7 @@ addEventListener('scroll',()=>{const h=document.documentElement;g('pg').style.wi
 document.addEventListener("click",e=>{const c=e.target.closest(".card");
 if(c){const t=T[c.dataset.i];g("mb").innerHTML=`<div class="art">${A[c.dataset.i]}</div><p class="eb">${t.n} · ${t.t}</p><h3>${t.h}</h3><p>${t.c}</p><ul>${t.s.map(s=>`<li><b>${s[0]}</b> ${s[1]}</li>`).join("")}</ul><button class="btn x">Cerrar</button>`;d.showModal();snd('open')}
 else if(e.target===d||e.target.closest(".x"))d.close()});
-g("th").onclick=()=>{const r=document.documentElement,k=r.dataset.theme?r.dataset.theme==="dark":matchMedia("(prefers-color-scheme:dark)").matches;r.dataset.theme=k?"light":"dark"};
+g("th").onclick=()=>{const r=document.documentElement;r.dataset.theme=r.dataset.theme==="dark"?"light":"dark"};
 const count=n=>{const to=+n.dataset.n,dc=+n.dataset.d||0,t0=performance.now();(function f(t){const p=Math.min((t-t0)/1600,1),v=(to*p).toFixed(dc).replace(".",",");n.textContent=v.replace(/\B(?=(\d{3})+(?!\d))/g,"\u00a0");if(p<1)requestAnimationFrame(f)})(t0)};
 const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target);x.target.querySelectorAll("[data-n]").forEach(count)}}),{threshold:.15});
 document.querySelectorAll(".rv").forEach(e=>io.observe(e));
